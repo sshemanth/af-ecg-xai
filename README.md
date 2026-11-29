@@ -97,7 +97,7 @@ Target: 1 = AF (with or without flutter), 0 = neither AF nor flutter. Flutter wi
 
 ## Pipeline
 
-Run the scripts in order from the project folder. Each writes a Markdown report to `results/`.
+Run the scripts in order from the project folder. Each writes a Markdown report to `results/`, which ships empty — see [`results/README.md`](results/README.md) for why and what regenerates it.
 
 ### 1. Label tables
 
